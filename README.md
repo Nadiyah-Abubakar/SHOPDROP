@@ -32,7 +32,7 @@ A modern e-commerce storefront built with React, TypeScript, Vite, Tailwind CSS,
 Clone the repository and install dependencies:
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/Nadiyah-Abubakar/shopdrop.git
 cd shopdropstore-main
 npm install
 ```
@@ -43,7 +43,7 @@ Start the development server:
 npm run dev
 ```
 
-The app will be available at `http://localhost:5173` (or the next open port Vite assigns).
+The app will be available at `http://localhost:8080` (or the next open port Vite assigns).
 
 ## Scripts
 
